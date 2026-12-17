@@ -1,0 +1,14 @@
+<resources>
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#080B10</item>
+        <item name="android:navigationBarColor">#080B10</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:colorAccent">#B8F2D0</item>
+        <item name="colorPrimary">#B8F2D0</item>
+        <item name="colorPrimaryVariant">#287A58</item>
+        <item name="colorOnPrimary">#07140E</item>
+        <item name="colorSecondary">#B8F2D0</item>
+    </style>
+</resources>
